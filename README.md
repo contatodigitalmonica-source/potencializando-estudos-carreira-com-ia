@@ -33,9 +33,8 @@ Use o prompt abaixo no ChatGPT (ou em qualquer outro chatbot da sua preferência
 
 ```
 Quero entrar na área de tecnologia, estou em transição de carreira e tenho 1h por dia para estudar.
-Meu background é em [sua área de origem, ex.: Psicologia].
-
-Me ajude a decidir por onde começar. Responda assim:
+Meu background: sou graduada em administração e licenciada em pedagogia, com mais de 10 anos de experiencia prática em gestão comercial, vendas, compras, liderança de equipes e atendimento ao cliente. Também atuo como empreendedora e tenho forte interesse comercial em automação digital para empresas (atendimento inteligente, whatsapp, Manychat, Make, n8n, Typebot e agentes de IA), alem da área de docência e treinamentos corporativos.
+Me ajude a decidir por onde começar na tecnologia para unir minha visão de negócios, didática e automação. Responda assim:
 
 1. Três áreas que combinam com meu perfil, em ordem de afinidade
 2. Uma sugestão final de qual escolher e o porquê
